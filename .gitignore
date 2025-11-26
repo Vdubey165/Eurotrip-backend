@@ -1,0 +1,15 @@
+# .gitignore for Backend (Node.js/Express, etc.)
+
+# Dependency directories
+/node_modules
+
+# Environment variables (Crucial for security!)
+.env
+.env.development
+.env.production
+.env.local
+
+# Log files and build outputs
+npm-debug.log*
+dist/
+build/
